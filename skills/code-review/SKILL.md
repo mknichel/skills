@@ -64,3 +64,7 @@ Share code review findings back to the user in the chat session.
 - Can a reader hold each part of the code in their head?
 - Are there signs of AI slop in the code?
 - Use the code-comments skill to check that the code is documented appropriately.
+
+## What to ignore
+
+- Do not output findings for issues that are overly stylistic or optional, like "you could change the style of this code by doing X" unless it concretely improves one of the above bullet points in what to look for.
